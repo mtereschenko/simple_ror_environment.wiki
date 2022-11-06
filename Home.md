@@ -1,3 +1,6 @@
+**NOTE**
+I'm NOT trying to invent a way how to use docker, docker-compose, Nginx, etc. I'm just trying to show you my vision of how an environment of a web application can be organized to have a clear vision in the context of a Ruby On Rails application.
+
 The main goal here is to allow developers to have more time for developing things rather than implementing new cool environment architecture for the project needs. As for me, I was just getting sick of each time inventing new project architecture and each time making new experiments and mistakes. It takes a lot of time and attention. So I decided to create a pattern for my projects that can fit all of my needs at the start of the project and can be easily changed by app goes to finish.
 
 ***
